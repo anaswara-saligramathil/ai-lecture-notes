@@ -1,0 +1,94 @@
+{
+    "version": "1.1.408",
+    "time": "1774713374791",
+    "generalDiagnostics": [
+        {
+            "file": "c:\\Users\\acer\\OneDrive\\Desktop\\miniproject\\backend\\gemini_module\\ai_client.py",
+            "severity": "error",
+            "message": "\"configure\" is not exported from module \"google.generativeai\"",
+            "range": {
+                "start": {
+                    "line": 14,
+                    "character": 14
+                },
+                "end": {
+                    "line": 14,
+                    "character": 23
+                }
+            },
+            "rule": "reportPrivateImportUsage"
+        },
+        {
+            "file": "c:\\Users\\acer\\OneDrive\\Desktop\\miniproject\\backend\\gemini_module\\ai_client.py",
+            "severity": "error",
+            "message": "\"GenerativeModel\" is not exported from module \"google.generativeai\"",
+            "range": {
+                "start": {
+                    "line": 16,
+                    "character": 22
+                },
+                "end": {
+                    "line": 16,
+                    "character": 37
+                }
+            },
+            "rule": "reportPrivateImportUsage"
+        },
+        {
+            "file": "c:\\Users\\acer\\OneDrive\\Desktop\\miniproject\\backend\\list_models.py",
+            "severity": "error",
+            "message": "\"configure\" is not exported from module \"google.generativeai\"",
+            "range": {
+                "start": {
+                    "line": 6,
+                    "character": 6
+                },
+                "end": {
+                    "line": 6,
+                    "character": 15
+                }
+            },
+            "rule": "reportPrivateImportUsage"
+        },
+        {
+            "file": "c:\\Users\\acer\\OneDrive\\Desktop\\miniproject\\backend\\list_models.py",
+            "severity": "error",
+            "message": "\"list_models\" is not exported from module \"google.generativeai\"",
+            "range": {
+                "start": {
+                    "line": 10,
+                    "character": 19
+                },
+                "end": {
+                    "line": 10,
+                    "character": 30
+                }
+            },
+            "rule": "reportPrivateImportUsage"
+        },
+        {
+            "file": "c:\\Users\\acer\\OneDrive\\Desktop\\miniproject\\backend\\routes\\process.py",
+            "severity": "error",
+            "message": "Argument of type \"str | None\" cannot be assigned to parameter \"filename\" of type \"str\" in function \"secure_filename\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+            "range": {
+                "start": {
+                    "line": 31,
+                    "character": 35
+                },
+                "end": {
+                    "line": 31,
+                    "character": 48
+                }
+            },
+            "rule": "reportArgumentType"
+        }
+    ],
+    "summary": {
+        "filesAnalyzed": 28,
+        "errorCount": 5,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 2.393
+    }
+}
+

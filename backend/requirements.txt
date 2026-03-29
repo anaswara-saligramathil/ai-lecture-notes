@@ -1,0 +1,16 @@
+flask
+flask-cors
+flask-jwt-extended
+werkzeug
+openai-whisper
+faster-whisper
+transformers
+torch
+spacy
+nltk
+keybert
+reportlab
+google-generativeai
+python-dotenv
+passlib
+requests
