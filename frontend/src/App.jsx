@@ -14,7 +14,6 @@ import Flashcards from './pages/Flashcards';
 import Quiz from './pages/Quiz';
 import History from './pages/History';
 import Library from './pages/Library';
-import Analytics from './pages/Analytics';
 import Settings from './pages/Settings';
 import { LectureProvider } from './context/LectureContext';
 
@@ -62,7 +61,6 @@ function AppRoutes() {
         <Route path="/flashcards" element={<ProtectedRoute><Flashcards /></ProtectedRoute>} />
         <Route path="/quiz" element={<ProtectedRoute><Quiz /></ProtectedRoute>} />
         <Route path="/library" element={<ProtectedRoute><Library /></ProtectedRoute>} />
-        <Route path="/analytics" element={<ProtectedRoute><Analytics /></ProtectedRoute>} />
         <Route path="/settings" element={<ProtectedRoute><Settings /></ProtectedRoute>} />
 
         {/* Legacy redirect or extra routes if needed */}

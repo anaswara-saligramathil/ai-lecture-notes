@@ -1,6 +1,6 @@
 import React from 'react';
 import { NavLink, Link, useNavigate } from 'react-router-dom';
-import { LayoutDashboard, UploadCloud, BookOpen, FileText, Layers, HelpCircle, Library, Settings, LogOut, BarChart3 } from 'lucide-react';
+import { LayoutDashboard, UploadCloud, BookOpen, FileText, Layers, HelpCircle, Library, Settings, LogOut } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { useLecture } from '../context/LectureContext';
 
@@ -98,20 +98,6 @@ const Sidebar = () => {
                     marginRight: '10px'
                 })}>
                     {({isActive}) => <><Library size={20} color={isActive ? "var(--primary)" : "currentColor"} /> Library</>}
-                </NavLink>
-
-                <NavLink to="/analytics" style={({isActive}) => ({
-                    display: 'flex', alignItems: 'center', gap: '12px', padding: '12px 16px 12px 20px', 
-                    borderRadius: '0 12px 12px 0', textDecoration: 'none', 
-                    color: isActive ? 'white' : 'var(--text-dim)', 
-                    background: isActive ? 'linear-gradient(90deg, rgba(245, 158, 11, 0.15) 0%, rgba(245, 158, 11, 0.05) 100%)' : 'transparent', 
-                    fontWeight: isActive ? 700 : 400, 
-                    transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)', 
-                    borderLeft: isActive ? '4px solid var(--warning)' : '4px solid transparent',
-                    boxShadow: isActive ? '8px 0 20px -10px rgba(245, 158, 11, 0.3)' : 'none',
-                    marginRight: '10px'
-                })}>
-                    {({isActive}) => <><BarChart3 size={20} color={isActive ? "var(--warning)" : "currentColor"} /> Analytics</>}
                 </NavLink>
             </nav>
 
